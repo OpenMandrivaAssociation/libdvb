@@ -11,6 +11,7 @@ Patch3:		libdvb-0.5.5.1-pkgconfig.patch
 Patch4:		libdvb-maindvb.patch
 Patch5:		libdvb-0.5.5.1-gcc43.patch
 Provides:	dvb-mpegtools
+BuildRequires:	make
 BuildRequires:	gcc-c++
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
