@@ -1,7 +1,7 @@
 Summary:	DVB mpegtools libdvb - base tools
 Name:		libdvb
 Version:	0.5.5.1
-Release:	11
+Release:	12
 License:	GPLv2+
 Group:		Video
 URL:		https://www.metzlerbros.org/dvb/
@@ -29,10 +29,10 @@ manipulation of various MPEG file formats and their DVB variants
 %prep
 
 %setup -q
-%patch0 -p1
-%patch3 -p1 -b .pkgconfig
-%patch4
-%patch5 -p1
+%patch 0 -p1
+%patch 3 -p1 -b .pkgconfig
+%patch 4
+%patch 5 -p1
 
 # no `configure` here..
 
